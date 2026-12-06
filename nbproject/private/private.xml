@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/user1/Downloads/MP4-20261205T164259Z-1-001/MP4/web/errors/error404.jsp</file>
+            <file>file:/C:/Users/user1/Downloads/MP4-20261205T164259Z-1-001/MP4/web/guestHome.jsp</file>
+            <file>file:/C:/Users/user1/Downloads/MP4-20261205T164259Z-1-001/MP4/web/errors/errorBookNotFound.jsp</file>
+            <file>file:/C:/Users/user1/Downloads/MP4-20261205T164259Z-1-001/MP4/web/errors/error401.jsp</file>
+            <file>file:/C:/Users/user1/Downloads/MP4-20261205T164259Z-1-001/MP4/web/readingList.jsp</file>
+            <file>file:/C:/Users/user1/Downloads/MP4-20261205T164259Z-1-001/MP4/src/java/controllers/LoginServlet.java</file>
+            <file>file:/C:/Users/user1/Downloads/MP4-20261205T164259Z-1-001/MP4/web/index.jsp</file>
+            <file>file:/C:/Users/user1/Downloads/MP4-20261205T164259Z-1-001/MP4/src/java/controllers/BookServlet.java</file>
+            <file>file:/C:/Users/user1/Downloads/MP4-20261205T164259Z-1-001/MP4/web/bookCollection.jsp</file>
+            <file>file:/C:/Users/user1/Downloads/MP4-20261205T164259Z-1-001/MP4/web/errors/error403.jsp</file>
+            <file>file:/C:/Users/user1/Downloads/MP4-20261205T164259Z-1-001/MP4/src/java/exceptions/BookNotFoundException.java</file>
+            <file>file:/C:/Users/user1/Downloads/MP4-20261205T164259Z-1-001/MP4/src/java/models/Book.java</file>
+            <file>file:/C:/Users/user1/Downloads/MP4-20261205T164259Z-1-001/MP4/web/WEB-INF/web.xml</file>
+            <file>file:/C:/Users/user1/Downloads/MP4-20261205T164259Z-1-001/MP4/src/java/models/BookList.java</file>
+            <file>file:/C:/Users/user1/Downloads/MP4-20261205T164259Z-1-001/MP4/src/java/controllers/LogoutServlet.java</file>
+            <file>file:/C:/Users/user1/Downloads/MP4-20261205T164259Z-1-001/MP4/web/userHome.jsp</file>
+        </group>
+    </open-files>
+</project-private>
